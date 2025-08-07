@@ -2,7 +2,7 @@
 
 julia_version = "1.11.6"
 manifest_format = "2.0"
-project_hash = "446384a837cf953b630ba9a1905a0053b0dc552f"
+project_hash = "c3c8b7b35f2348ae361388613bd1818eb3feaed6"
 
 [[deps.Artifacts]]
 uuid = "56f22d72-fd6d-98f1-02f0-08ddc0907c33"
@@ -26,12 +26,6 @@ version = "1.11.0"
 deps = ["Artifacts", "CompilerSupportLibraries_jll", "Libdl"]
 uuid = "4536629a-c528-5b80-bd46-f80d51c5b363"
 version = "0.3.27+1"
-
-[[deps.SavitzkyGolay]]
-deps = ["LinearAlgebra"]
-git-tree-sha1 = "7bbc5949a42f53f4fca1a0157c72f9d3f78050d1"
-uuid = "c4bf5708-b6a6-4fbe-bcd0-6850ed671584"
-version = "0.9.1"
 
 [[deps.libblastrampoline_jll]]
 deps = ["Artifacts", "Libdl"]
